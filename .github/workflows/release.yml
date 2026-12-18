@@ -44,9 +44,17 @@ jobs:
 
       - name: Exporter les données actives (DuckDB + Parquet)
         run: |
+          # Sans maintenance active, data/active/ ne contient que .gitkeep et le
+          # glob ne matche rien : on exporte alors une table vide qui reprend le
+          # schéma des archives, pour que la release ait toujours ses assets.
+          if compgen -G 'data/active/*.json' > /dev/null; then
+            SOURCE="SELECT * FROM read_json_auto('data/active/*.json', union_by_name=true)"
+          else
+            echo "Aucune maintenance active : export d'une table vide."
+            SOURCE="SELECT * FROM read_json_auto('data/archive/*/*.json', union_by_name=true) LIMIT 0"
+          fi
           duckdb interventions.duckdb "
-            CREATE TABLE interventions AS
-              SELECT * FROM read_json_auto('data/active/*.json', union_by_name=true);
+            CREATE TABLE interventions AS ${SOURCE};
             COPY interventions TO 'interventions.parquet' (FORMAT PARQUET);
           "
 
