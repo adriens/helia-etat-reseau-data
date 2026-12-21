@@ -421,12 +421,12 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "duckdb", specifier = ">=2.0.1" },
-    { name = "helia-etat-reseaux", specifier = ">=0.7.8" },
+    { name = "helia-etat-reseaux", specifier = ">=0.7.9" },
 ]
 
 [[package]]
 name = "helia-etat-reseaux"
-version = "0.7.8"
+version = "0.7.9"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "apscheduler" },
@@ -443,9 +443,9 @@ dependencies = [
     { name = "streamlit" },
     { name = "uvicorn", extra = ["standard"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/83/6a/bdc6194bee0e4458e2e1d46226e5f5ff05814deca363ad8c65b1288b7ee7/helia_etat_reseaux-0.7.8.tar.gz", hash = "sha256:4dd973550b71485c8741e5e33c1516683afb65b152c42ef394641843122a19fc", size = 226178, upload-time = "2026-12-15T19:58:30.627Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/25/82/0f1409a1912769c25983f899e63e9b379a6ee600a0e87316042cf6ef8928/helia_etat_reseaux-0.7.9.tar.gz", hash = "sha256:4558a0db47b9c5e4e0e29597e8f08cfa91d9a04a87b53243804d33a426483d97", size = 226287, upload-time = "2026-12-21T07:44:37.586Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/21/da/0f851c78cba6ce06fa7dca8f2bb18fd20681ecfd8903759a46722bfcd3cd/helia_etat_reseaux-0.7.8-py3-none-any.whl", hash = "sha256:079170c8aa183ee5e7aba4d8d292b77a859edf4323e9e4c3bfcc4cf366abae68", size = 24545, upload-time = "2026-12-15T19:58:29.768Z" },
+    { url = "https://files.pythonhosted.org/packages/1f/7c/944d0f59135b2c2800a9535b7cad57415c6bd534faa57baef9e0f73a2d6c/helia_etat_reseaux-0.7.9-py3-none-any.whl", hash = "sha256:e92f51602511074bdc9b213a86c1578f7fb4614e40f8e484e4c3e5eef5d6a405", size = 24602, upload-time = "2026-12-21T07:44:36.677Z" },
 ]
 
 [[package]]
